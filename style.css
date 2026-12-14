@@ -1,0 +1,170 @@
+/* ============================================
+   G</>AI — style.css
+   تم تیره و مینیمال
+   ============================================ */
+
+:root {
+  --bg: #1f2228;
+  --surface: #262a32;
+  --border: #343a44;
+  --text: #ffffff;
+  --text-muted: rgba(255, 255, 255, 0.5);
+  --accent: #7dd3fc;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 48px 24px;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ---------- سربرگ و برند ---------- */
+
+header {
+  width: 100%;
+  max-width: 760px;
+  margin-bottom: 48px;
+  text-align: center;
+}
+
+header h1 {
+  font-family: var(--font-mono);
+  font-size: 2.5rem;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  margin-bottom: 8px;
+}
+
+header h1 .slash {
+  color: var(--accent);
+}
+
+header p {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+/* ---------- فرم اصلی ---------- */
+
+main {
+  width: 100%;
+  max-width: 760px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+textarea {
+  width: 100%;
+  min-height: 120px;
+  padding: 16px;
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 0;
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  line-height: 1.6;
+  resize: vertical;
+  outline: none;
+  transition: border-color 0.15s ease;
+}
+
+textarea::placeholder {
+  color: var(--text-muted);
+}
+
+textarea:focus {
+  border-color: var(--accent);
+}
+
+button {
+  padding: 14px 24px;
+  background: var(--text);
+  color: var(--bg);
+  border: none;
+  border-radius: 0;
+  font-family: var(--font-mono);
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* ---------- پیام محدودیت ---------- */
+
+#limit-msg {
+  color: #fca5a5;
+  font-size: 0.9rem;
+  min-height: 1.4em;
+}
+
+/* ---------- خروجی کد ---------- */
+
+#output {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 16px;
+  font-family: var(--font-mono);
+  font-size: 0.875rem;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  word-break: break-word;
+  min-height: 120px;
+  overflow-x: auto;
+  direction: ltr;
+  text-align: left;
+}
+
+/* ---------- فوتر ---------- */
+
+footer {
+  margin-top: 64px;
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  text-align: center;
+}
+
+/* ---------- موبایل ---------- */
+
+@media (max-width: 600px) {
+  body {
+    padding: 32px 16px;
+  }
+
+  header h1 {
+    font-size: 1.8rem;
+  }
+}
