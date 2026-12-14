@@ -1,4 +1,4 @@
-const API_URL = "https://YOUR-SERVICE.koyeb.app/api.php";
+const API_URL = "https://gaibackend-8ozscod1.back4.app/";
 
 document.getElementById("send").addEventListener("click", async () => {
   const prompt = document.getElementById("prompt").value.trim();
