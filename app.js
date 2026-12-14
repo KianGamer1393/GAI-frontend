@@ -1,4 +1,4 @@
-const API_URL = "https://gaibackend-8ozscod1.back4.app/";
+const API_URL = "https://gaibackend-8ozscod1.back4.app/api.php";
 
 document.getElementById("send").addEventListener("click", async () => {
   const prompt = document.getElementById("prompt").value.trim();
